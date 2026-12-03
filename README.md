@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Ahan Mirza</h1>
+<h1 align="center">Hi , I'm Ahan Mirza</h1>
 
 <h3 align="center">Code • Hardware • Design</h3>
 
@@ -11,7 +11,7 @@
   Student developer exploring tech, creating practical hardware and software projects, and learning by building.
 </p>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center"> About Me</h2>
 
 
 **Ahan**, here — a first-year **B.Tech Engineering** student at the **University of Engineering and Management (UEM)** and a **Google Student Ambassador**.
@@ -24,7 +24,7 @@ My goal is simple: build practical things, experiment with hardware and design, 
 
 <br clear="right"/>
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center"> Connect</h2>
 
 <p align="center">
   <a href="https://github.com/mizStudio">
@@ -44,7 +44,7 @@ My goal is simple: build practical things, experiment with hardware and design, 
   </a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center"> Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,py,git,github,vscode,html,css,raspberrypi,arduino,inkscape" alt="Tech Stack" />
@@ -52,7 +52,7 @@ My goal is simple: build practical things, experiment with hardware and design, 
 
 
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center"> GitHub Stats</h2>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mizStudio&theme=city_lights&hide_border=false&border_radius=5" height="150" alt="GitHub Streak" />
